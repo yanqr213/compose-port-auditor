@@ -1,0 +1,6 @@
+severity_overrides: {}
+allowed_public_ports: []
+allowed_sensitive_env: []
+allowed_dangerous_volumes: []
+require_healthcheck: true
+ignore_rules: []
